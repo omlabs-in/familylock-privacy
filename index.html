@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FamilyLock by OmLabs</title>
+  <meta name="description" content="Privacy Policy for FamilyLock Parent v1.0 and FamilyLock Child v2.0, published by OmLabs. Learn how Location, Accessibility, Usage Access, Camera/Audio, and Firebase Realtime Database are used strictly for parental safety with user consent." />
+  <style>
+    :root {
+      --purple: #6C5CE7;
+      --purple-light: #8E75FF;
+      --purple-soft: #F0EDFF;
+      --blue: #2563EB;
+      --blue-dark: #1D4ED8;
+      --blue-soft: #E8F1FF;
+      --green: #10B981;
+      --green-soft: #E6FBF2;
+      --bg: #F5F6FA;
+      --surface: #FFFFFF;
+      --text: #1F2430;
+      --muted: #5B667A;
+      --border: #E6E9F2;
+      --radius: 18px;
+      --shadow: 0 8px 30px rgba(31, 36, 48, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--purple) 0%, #5B6AF0 52%, var(--blue) 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.09);
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 240px;
+      height: 240px;
+      top: -90px;
+      right: -60px;
+    }
+
+    .hero::after {
+      width: 190px;
+      height: 190px;
+      bottom: -80px;
+      left: -50px;
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .hero p {
+      margin: 0 auto 18px;
+      max-width: 640px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      font-size: 0.84rem;
+    }
+
+    .meta-pill {
+      background: rgba(15, 23, 42, 0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: -34px auto 48px;
+      padding: 0 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .toc-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--blue-dark);
+      background: var(--blue-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      background: var(--blue);
+      color: #FFFFFF;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 4px 16px rgba(31, 36, 48, 0.04);
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 0.94rem;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .summary-card span {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 26px 24px;
+      margin-bottom: 18px;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--purple);
+      background: var(--purple-soft);
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: #333C4D;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: #333C4D;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .perm-item {
+      border: 1px solid var(--border);
+      background: #FAFBFE;
+      border-radius: 14px;
+      padding: 15px 16px;
+      margin-bottom: 12px;
+    }
+
+    .perm-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .perm-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .perm-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+
+    .app-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-child {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+    }
+
+    .tag-both {
+      background: var(--purple-soft);
+      color: var(--purple);
+    }
+
+    .perm-code {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.76rem;
+      background: #EEF1F7;
+      color: #334155;
+      padding: 2px 7px;
+      border-radius: 6px;
+      margin: 2px 4px 4px 0;
+    }
+
+    .callout {
+      background: var(--green-soft);
+      border-left: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: #065F46;
+      font-size: 0.94rem;
+      margin: 14px 0;
+    }
+
+    .callout-purple {
+      background: var(--purple-soft);
+      border-left: 4px solid var(--purple);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: #3F3399;
+      font-size: 0.94rem;
+      margin: 14px 0;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, #F6F4FF 0%, #EEF4FF 100%);
+      border: 1px solid #DDE5FA;
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 12px;
+    }
+
+    .contact-box a {
+      color: var(--blue-dark);
+      font-weight: 700;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      background: #F8FAFC;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 8px 16px 36px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 36px 16px 56px;
+      }
+
+      .card {
+        padding: 20px 16px;
+      }
+
+      .perm-item {
+        padding: 13px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge">OmLabs &bull; Official Privacy Policy</div>
+      <h1>FamilyLock Privacy Policy</h1>
+      <p>
+        How <strong>FamilyLock Parent</strong> and <strong>FamilyLock Child</strong> collect, protect, and use data strictly for parental safety with explicit user consent.
+      </p>
+      <div class="meta-pills">
+        <span class="meta-pill">Publisher: OmLabs</span>
+        <span class="meta-pill">Effective Date: December 27, 2026</span>
+        <span class="meta-pill">FamilyLock Parent v1.0</span>
+        <span class="meta-pill">FamilyLock Child v2.0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="toc" aria-label="Quick navigation">
+      <p class="toc-title">On this page</p>
+      <div class="toc-links">
+        <a href="#overview">Overview</a>
+        <a href="#apps">Covered Apps</a>
+        <a href="#permissions">Permissions &amp; Data</a>
+        <a href="#firebase">Firebase &amp; Storage</a>
+        <a href="#sharing">Data Sharing</a>
+        <a href="#consent">Consent &amp; Control</a>
+        <a href="#deletion">Data Deletion</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="summary-grid" aria-label="Privacy highlights">
+      <div class="summary-card">
+        <strong>Parental Safety Only</strong>
+        <span>All features operate strictly to help parents keep their child's device safe.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Explicit User Consent</strong>
+        <span>Every sensitive permission is disclosed in-app and manually approved on the device.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Data Is Never Sold</strong>
+        <span>We never sell, rent, or share personal data with advertisers or data brokers.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Easy Deletion</strong>
+        <span>Parents can revoke access anytime or email us to permanently delete synced data.</span>
+      </div>
+    </section>
+
+    <section class="card" id="overview">
+      <h2><span class="section-num">1</span> Overview &amp; Commitment</h2>
+      <p>
+        <strong>OmLabs</strong> ("we", "our", or "us") develops and publishes the <strong>FamilyLock</strong> family safety suite, consisting of <strong>FamilyLock Parent (v1.0)</strong> and <strong>FamilyLock Child (v2.0)</strong>.
+      </p>
+      <p>
+        FamilyLock is designed strictly for legitimate parental control and child safety. It must only be installed on a child's device by a parent or legal guardian with proper knowledge and explicit consent. FamilyLock is <strong>not</strong> covert spyware and must never be used to monitor any adult or device without authorization.
+      </p>
+      <div class="callout">
+        <strong>Zero Data Selling Promise:</strong> OmLabs does not sell, rent, trade, or monetize your personal information or your child's device data. We do not display third-party behavioral ads and we do not use your data for marketing or analytics profiling.
+      </div>
+    </section>
+
+    <section class="card" id="apps">
+      <h2><span class="section-num">2</span> Applications Covered</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>App Name</th>
+              <th>Version</th>
+              <th>Package ID</th>
+              <th>Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>FamilyLock Parent</strong></td>
+              <td>1.0</td>
+              <td><code>com.familylock.parent</code></td>
+              <td>Allows parents to view synced device status, manage app limits/blocks, send safety commands, and monitor alerts.</td>
+            </tr>
+            <tr>
+              <td><strong>FamilyLock Child</strong></td>
+              <td>2.0</td>
+              <td><code>com.familylock.child</code></td>
+              <td>Runs on the child's device after in-app disclosure and permission approval to enforce parental rules and sync safety telemetry.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="permissions">
+      <h2><span class="section-num">3</span> Permissions &amp; How Data Is Used</h2>
+      <p>
+        Before FamilyLock Child begins pairing or syncing, it displays a prominent in-app <strong>Privacy &amp; Disclosure</strong> screen. No sensitive data is collected unless the parent/guardian agrees and grants each corresponding Android permission.
+      </p>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Location (Foreground &amp; Background)</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">ACCESS_FINE_LOCATION</span>
+          <span class="perm-code">ACCESS_COARSE_LOCATION</span>
+          <span class="perm-code">ACCESS_BACKGROUND_LOCATION</span>
+          <span class="perm-code">FOREGROUND_SERVICE_LOCATION</span>
+        </div>
+        <p>
+          Used to share live GPS coordinates with the paired FamilyLock Parent app so parents can locate their child's device for safety and recovery—including when the app runs in the background as a visible foreground service notification.
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Accessibility Service</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">BIND_ACCESSIBILITY_SERVICE</span>
+        </div>
+        <p>
+          The <em>FamilyLock Protection Service</em> monitors active foreground app events solely to enforce parent-configured app blocks and prevent unauthorized disabling or uninstallation of FamilyLock Child. It is <strong>not</strong> used to read passwords, record keystrokes, scrape private messages, or bypass Android privacy controls.
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Usage Access &amp; Installed Apps List</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">PACKAGE_USAGE_STATS</span>
+          <span class="perm-code">QUERY_ALL_PACKAGES</span>
+        </div>
+        <p>
+          Used to collect daily app usage statistics, screen time durations, and the list of installed apps so parents can review screen time activity and select which apps to allow or block on their child's device.
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Camera &amp; Audio (Microphone)</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">CAMERA</span>
+          <span class="perm-code">RECORD_AUDIO</span>
+        </div>
+        <p>
+          Declared solely for optional, parent-initiated safety check-in features (such as Camera Snapshot, Remote Camera, or One-Way Audio) when enabled and explicitly consented to on the child's device. Camera and microphone permissions are never used covertly, for advertising, or for any purpose unrelated to parental safety. (Note: In current releases, certain remote camera and audio actions in FamilyLock Parent may display as upcoming features.)
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Notifications, Overlay, Device Admin &amp; Device Status</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">BIND_NOTIFICATION_LISTENER_SERVICE</span>
+          <span class="perm-code">POST_NOTIFICATIONS</span>
+          <span class="perm-code">SYSTEM_ALERT_WINDOW</span>
+          <span class="perm-code">BIND_DEVICE_ADMIN</span>
+          <span class="perm-code">RECEIVE_BOOT_COMPLETED</span>
+          <span class="perm-code">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</span>
+        </div>
+        <p>
+          Used to show the persistent protection notification, sync safety notification alerts to the parent app, display lock/block screens when restricted apps or screen locks are active, ring remote safety alarms, report device battery/network/permission status, and help prevent unauthorized uninstallation while parental protection is turned on.
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Internet &amp; Network State</span>
+          <span class="app-tag tag-both">Parent &amp; Child</span>
+        </div>
+        <div>
+          <span class="perm-code">INTERNET</span>
+          <span class="perm-code">ACCESS_NETWORK_STATE</span>
+        </div>
+        <p>
+          Required to securely connect both apps to Firebase Authentication and Firebase Realtime Database over HTTPS/TLS for family pairing and real-time synchronization.
+        </p>
+      </div>
+    </section>
+
+    <section class="card" id="firebase">
+      <h2><span class="section-num">4</span> Firebase Realtime Database &amp; Security</h2>
+      <p>
+        FamilyLock uses <strong>Google Firebase Authentication (Anonymous Auth)</strong> and <strong>Firebase Realtime Database</strong> as its cloud synchronization backend.
+      </p>
+      <ul>
+        <li><strong>What is synced under your family pairing code:</strong> Device online/battery/permission status, live GPS coordinates, daily app usage stats and screen time summaries, notification alerts (when enabled), blocked-app rules, lock state, and parent-issued safety commands/acknowledgments.</li>
+        <li><strong>In-transit protection:</strong> All communication between FamilyLock Parent, FamilyLock Child, and Firebase is encrypted using HTTPS/TLS with refreshed Firebase Anonymous Auth ID tokens.</li>
+        <li><strong>On-device protection:</strong> Both apps disable automatic Android cloud backups (<code>android:allowBackup="false"</code>) to avoid unintended copies of pairing configuration.</li>
+        <li><strong>Custom Firebase URL option:</strong> Users who configure their own Firebase Realtime Database URL remain in direct control of their own Firebase project and database rules.</li>
+      </ul>
+      <p>
+        Google Firebase processes data in accordance with Google's privacy and security practices. You can learn more at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a>.
+      </p>
+    </section>
+
+    <section class="card" id="sharing">
+      <h2><span class="section-num">5</span> Data Sharing &amp; Third Parties</h2>
+      <p>We share data <strong>only</strong> as necessary to operate FamilyLock's parental safety features:</p>
+      <ul>
+        <li><strong>Paired Parent Device:</strong> Data synced from FamilyLock Child is made available exclusively to the FamilyLock Parent app paired with the matching family code.</li>
+        <li><strong>Infrastructure Provider:</strong> Google Firebase (Authentication and Realtime Database) hosts and relays encrypted sync data on our behalf.</li>
+        <li><strong>Legal Requirements:</strong> We may disclose limited information only if strictly required by applicable law, valid court order, or legal process.</li>
+      </ul>
+      <div class="callout-purple">
+        We <strong>never</strong> sell personal data, run third-party advertising SDKs, or share child data with data brokers or marketing networks.
+      </div>
+    </section>
+
+    <section class="card" id="consent">
+      <h2><span class="section-num">6</span> Parental Consent, Children's Privacy &amp; Controls</h2>
+      <p>
+        FamilyLock is intended to be set up and managed by a parent or legal guardian. In compliance with applicable children's privacy laws (including COPPA and GDPR principles for parental consent), we do not knowingly collect personal information from children independently of a parent's setup and consent.
+      </p>
+      <p>Parents and guardians can manage or stop data collection at any time by:</p>
+      <ul>
+        <li>Revoking individual permissions (Location, Usage Access, Accessibility, Notification Access, Camera, Microphone, or Device Admin) in Android Settings on the child's device.</li>
+        <li>Unpairing or resetting the family code inside the app settings.</li>
+        <li>Disabling Device Admin protection (using the parent-controlled PIN if enabled) and uninstalling <strong>FamilyLock Child</strong> and/or <strong>FamilyLock Parent</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="deletion">
+      <h2><span class="section-num">7</span> Data Retention &amp; How to Request Deletion</h2>
+      <p>
+        Synced family data remains in Firebase Realtime Database only for as long as your family pairing record is active so the Parent app can display current device safety information.
+      </p>
+      <h3>How to Request Permanent Deletion</h3>
+      <p>You can request permanent deletion of all data associated with your family pairing code at any time:</p>
+      <ol>
+        <li>Send an email to <a href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Data%20Deletion%20Request">kamalsharmayt2007@gmail.com</a> with the subject line <strong>"FamilyLock Data Deletion Request"</strong>.</li>
+        <li>Include your <strong>Family Pairing Code</strong> (and specify whether you are using the default OmLabs Firebase database or a custom Firebase URL) so we can locate and delete the exact record.</li>
+        <li>We will verify your request and permanently delete all synced records under that family code (location, usage stats, alerts, device status, and command history) within <strong>7 business days</strong> (and no later than 30 days). We will reply by email to confirm completion.</li>
+      </ol>
+      <p>
+        Uninstalling FamilyLock Parent and FamilyLock Child immediately deletes all locally stored pairing settings and preferences on your devices.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2><span class="section-num">8</span> Changes &amp; Contact Information</h2>
+      <p>
+        We may update this Privacy Policy as FamilyLock evolves or as required by legal or app-store guidelines. When we make changes, we will update the <strong>Effective Date</strong> at the top of this page.
+      </p>
+      <div class="contact-box">
+        <strong>OmLabs — Privacy &amp; Support</strong><br />
+        Developer / Publisher: OmLabs<br />
+        Apps: FamilyLock Parent (v1.0) &amp; FamilyLock Child (v2.0)<br />
+        Email: <a href="mailto:kamalsharmayt2007@gmail.com">kamalsharmayt2007@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 OmLabs. All rights reserved. &bull; FamilyLock Privacy Policy
+  </footer>
+</body>
+</html>
