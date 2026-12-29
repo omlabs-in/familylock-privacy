@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — FamilyLock by OmLabs</title>
-  <meta name="description" content="Privacy Policy for FamilyLock Parent v1.0 and FamilyLock Child v2.0, published by OmLabs. Learn how Location, Accessibility, Usage Access, Camera/Audio, and Firebase Realtime Database are used strictly for parental safety with user consent." />
+  <title>Privacy Policy &amp; Terms of Use — FamilyLock by OmLabs</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="Privacy Policy and Terms of Use for FamilyLock Parent v1.2.1 and FamilyLock Child v1.2.1, published by OmLabs. Covers Email/Password Auth, remote camera/audio, screen mirroring, local recordings, data retention, and India DPDP Act parental consent." />
   <style>
     :root {
       --purple: #6C5CE7;
@@ -405,16 +407,16 @@
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <div class="badge">OmLabs &bull; Official Privacy Policy</div>
-      <h1>FamilyLock Privacy Policy</h1>
+      <div class="badge">OmLabs &bull; Official Privacy Policy &amp; Terms</div>
+      <h1>FamilyLock Privacy Policy &amp; Terms</h1>
       <p>
         How <strong>FamilyLock Parent</strong> and <strong>FamilyLock Child</strong> collect, protect, and use data strictly for parental safety with explicit user consent.
       </p>
       <div class="meta-pills">
         <span class="meta-pill">Publisher: OmLabs</span>
-        <span class="meta-pill">Effective Date: December 27, 2026</span>
-        <span class="meta-pill">FamilyLock Parent v1.0</span>
-        <span class="meta-pill">FamilyLock Child v2.0</span>
+        <span class="meta-pill">Effective Date: December 29, 2026</span>
+        <span class="meta-pill">FamilyLock Parent v1.2.1</span>
+        <span class="meta-pill">FamilyLock Child v1.2.1</span>
       </div>
     </div>
   </header>
@@ -426,11 +428,12 @@
         <a href="#overview">Overview</a>
         <a href="#apps">Covered Apps</a>
         <a href="#permissions">Permissions &amp; Data</a>
-        <a href="#firebase">Firebase &amp; Storage</a>
+        <a href="#firebase">Auth, Firebase &amp; Security</a>
         <a href="#sharing">Data Sharing</a>
-        <a href="#consent">Consent &amp; Control</a>
-        <a href="#deletion">Data Deletion</a>
+        <a href="#consent">Consent &amp; DPDP Act</a>
+        <a href="#deletion">Retention &amp; Deletion</a>
         <a href="#contact">Contact</a>
+        <a href="#terms">Terms of Use</a>
       </div>
     </nav>
 
@@ -448,15 +451,15 @@
         <span>We never sell, rent, or share personal data with advertisers or data brokers.</span>
       </div>
       <div class="summary-card">
-        <strong>Easy Deletion</strong>
-        <span>Parents can revoke access anytime or email us to permanently delete synced data.</span>
+        <strong>In-App Deletion</strong>
+        <span>Parents can delete their account and all synced cloud data directly inside the app.</span>
       </div>
     </section>
 
     <section class="card" id="overview">
       <h2><span class="section-num">1</span> Overview &amp; Commitment</h2>
       <p>
-        <strong>OmLabs</strong> ("we", "our", or "us") develops and publishes the <strong>FamilyLock</strong> family safety suite, consisting of <strong>FamilyLock Parent (v1.0)</strong> and <strong>FamilyLock Child (v2.0)</strong>.
+        <strong>OmLabs</strong> ("we", "our", or "us") develops and publishes the <strong>FamilyLock</strong> family safety suite, consisting of <strong>FamilyLock Parent (v1.2.1)</strong> and <strong>FamilyLock Child (v1.2.1)</strong>.
       </p>
       <p>
         FamilyLock is designed strictly for legitimate parental control and child safety. It must only be installed on a child's device by a parent or legal guardian with proper knowledge and explicit consent. FamilyLock is <strong>not</strong> covert spyware and must never be used to monitor any adult or device without authorization.
@@ -481,15 +484,15 @@
           <tbody>
             <tr>
               <td><strong>FamilyLock Parent</strong></td>
-              <td>1.0</td>
+              <td>1.2.1</td>
               <td><code>com.familylock.parent</code></td>
-              <td>Allows parents to view synced device status, manage app limits/blocks, send safety commands, and monitor alerts.</td>
+              <td>Allows signed-in parents to view synced device status, manage app limits/blocks, view live safety feeds (camera, screen, audio), store optional local recordings on the parent device, and delete their account/data.</td>
             </tr>
             <tr>
               <td><strong>FamilyLock Child</strong></td>
-              <td>2.0</td>
+              <td>1.2.1</td>
               <td><code>com.familylock.child</code></td>
-              <td>Runs on the child's device after in-app disclosure and permission approval to enforce parental rules and sync safety telemetry.</td>
+              <td>Runs on the child's device after in-app disclosure and permission approval to enforce parental rules, PIN-protected app lock, optional launcher icon hide, and sync safety telemetry and live check-ins.</td>
             </tr>
           </tbody>
         </table>
@@ -514,20 +517,20 @@
           <span class="perm-code">FOREGROUND_SERVICE_LOCATION</span>
         </div>
         <p>
-          Used to share live GPS coordinates with the paired FamilyLock Parent app so parents can locate their child's device for safety and recovery—including when the app runs in the background as a visible foreground service notification.
+          Used to share live GPS coordinates with the paired FamilyLock Parent app so parents can locate their child's device for safety and recovery—including when the app runs in the background with a visible foreground service notification.
         </p>
       </div>
 
       <div class="perm-item">
         <div class="perm-header">
-          <span class="perm-name">Accessibility Service</span>
+          <span class="perm-name">Accessibility Service &amp; App Protection</span>
           <span class="app-tag tag-child">FamilyLock Child</span>
         </div>
         <div>
           <span class="perm-code">BIND_ACCESSIBILITY_SERVICE</span>
         </div>
         <p>
-          The <em>FamilyLock Protection Service</em> monitors active foreground app events solely to enforce parent-configured app blocks and prevent unauthorized disabling or uninstallation of FamilyLock Child. It is <strong>not</strong> used to read passwords, record keystrokes, scrape private messages, or bypass Android privacy controls.
+          The <em>FamilyLock Protection Service</em> monitors active foreground app events solely to enforce parent-configured app blocks, prevent unauthorized disabling or uninstallation of FamilyLock Child, and capture on-demand screen snapshots (via Android's Accessibility screenshot API when granted). It is <strong>not</strong> used to read passwords, record keystrokes, or scrape private messages.
         </p>
       </div>
 
@@ -547,21 +550,36 @@
 
       <div class="perm-item">
         <div class="perm-header">
-          <span class="perm-name">Camera &amp; Audio (Microphone)</span>
+          <span class="perm-name">Camera &amp; Live One-Way Audio (Microphone)</span>
           <span class="app-tag tag-child">FamilyLock Child</span>
         </div>
         <div>
           <span class="perm-code">CAMERA</span>
           <span class="perm-code">RECORD_AUDIO</span>
+          <span class="perm-code">FOREGROUND_SERVICE_CAMERA</span>
+          <span class="perm-code">FOREGROUND_SERVICE_MICROPHONE</span>
         </div>
         <p>
-          Declared solely for optional, parent-initiated safety check-in features (such as Camera Snapshot, Remote Camera, or One-Way Audio) when enabled and explicitly consented to on the child's device. Camera and microphone permissions are never used covertly, for advertising, or for any purpose unrelated to parental safety. (Note: In current releases, certain remote camera and audio actions in FamilyLock Parent may display as upcoming features.)
+          Used for parent-initiated safety check-ins including <strong>Camera Snapshot</strong>, <strong>Live Camera / Live Video</strong> (with front/back camera switching), and <strong>Live One-Way Audio</strong> (continuous surrounding audio while the session is active until manually stopped by the parent). While active, FamilyLock Child displays a persistent foreground service notification indicating camera or microphone use. Live frames and short audio chunks are overwritten continuously in a single real-time relay slot and are <strong>not</strong> archived on our cloud servers. Parents may optionally choose to record audio or video locally on the <strong>parent device only</strong> (saved in <code>Music/FamilyLock</code> or <code>Movies/FamilyLock</code>).
         </p>
       </div>
 
       <div class="perm-item">
         <div class="perm-header">
-          <span class="perm-name">Notifications, Overlay, Device Admin &amp; Device Status</span>
+          <span class="perm-name">Screen Snapshot &amp; Live Screen Mirroring</span>
+          <span class="app-tag tag-child">FamilyLock Child</span>
+        </div>
+        <div>
+          <span class="perm-code">FOREGROUND_SERVICE_MEDIA_PROJECTION</span>
+        </div>
+        <p>
+          Used when a parent explicitly initiates a Screen Snapshot or Live Screen Mirroring session after Android's system screen-capture consent prompt is approved on the child device. Live screen frames are transmitted continuously via a single overwritten relay slot while mirroring is active until manually stopped, and are <strong>not</strong> archived on cloud servers. Optional recordings made during mirroring (with or without audio) are saved locally on the parent device only.
+        </p>
+      </div>
+
+      <div class="perm-item">
+        <div class="perm-header">
+          <span class="perm-name">Notifications, Overlay, Device Admin, App Hide &amp; App Lock</span>
           <span class="app-tag tag-child">FamilyLock Child</span>
         </div>
         <div>
@@ -571,9 +589,10 @@
           <span class="perm-code">BIND_DEVICE_ADMIN</span>
           <span class="perm-code">RECEIVE_BOOT_COMPLETED</span>
           <span class="perm-code">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</span>
+          <span class="perm-code">FOREGROUND_SERVICE_DATA_SYNC</span>
         </div>
         <p>
-          Used to show the persistent protection notification, sync safety notification alerts to the parent app, display lock/block screens when restricted apps or screen locks are active, ring remote safety alarms, report device battery/network/permission status, and help prevent unauthorized uninstallation while parental protection is turned on.
+          Used to show the persistent protection notification, sync device notifications to the paired parent app, display lock/block screens when restricted apps or screen locks are active, ring remote safety alarms, report device battery/network/permission status, and help prevent unauthorized uninstallation. Parents may also enable <strong>App Lock</strong> (requiring the 4-digit Parent PIN to open FamilyLock Child or its settings) and <strong>Hide App Icon</strong> (toggling the launcher shortcut via Android <code>activity-alias</code>; the app remains accessible via the persistent notification or the <code>familylock://open</code> link from the Parent app). On Android 13+, we also guide parents to disable "Pause app activity if unused" and set Battery to Unrestricted so safety protection stays reliable.
         </p>
       </div>
 
@@ -587,24 +606,26 @@
           <span class="perm-code">ACCESS_NETWORK_STATE</span>
         </div>
         <p>
-          Required to securely connect both apps to Firebase Authentication and Firebase Realtime Database over HTTPS/TLS for family pairing and real-time synchronization.
+          Required to securely connect both apps to Firebase Authentication and Firebase Realtime Database over HTTPS/TLS for family pairing, rules sync, and live safety sessions.
         </p>
       </div>
     </section>
 
     <section class="card" id="firebase">
-      <h2><span class="section-num">4</span> Firebase Realtime Database &amp; Security</h2>
+      <h2><span class="section-num">4</span> Authentication, Firebase Storage &amp; Security</h2>
       <p>
-        FamilyLock uses <strong>Google Firebase Authentication (Anonymous Auth)</strong> and <strong>Firebase Realtime Database</strong> as its cloud synchronization backend.
+        FamilyLock uses <strong>Google Firebase Authentication</strong> and <strong>Firebase Realtime Database</strong> as its cloud synchronization backend.
       </p>
       <ul>
-        <li><strong>What is synced under your family pairing code:</strong> Device online/battery/permission status, live GPS coordinates, daily app usage stats and screen time summaries, notification alerts (when enabled), blocked-app rules, lock state, and parent-issued safety commands/acknowledgments.</li>
-        <li><strong>In-transit protection:</strong> All communication between FamilyLock Parent, FamilyLock Child, and Firebase is encrypted using HTTPS/TLS with refreshed Firebase Anonymous Auth ID tokens.</li>
-        <li><strong>On-device protection:</strong> Both apps disable automatic Android cloud backups (<code>android:allowBackup="false"</code>) to avoid unintended copies of pairing configuration.</li>
-        <li><strong>Custom Firebase URL option:</strong> Users who configure their own Firebase Realtime Database URL remain in direct control of their own Firebase project and database rules.</li>
+        <li><strong>Parent Account Auth (Email &amp; Password):</strong> In v1.2.1, parents sign up and sign in using Firebase Email/Password Authentication. Your parent account email address, display name, and account creation metadata are stored under <code>/users/{uid}/profile</code> solely to identify your account and manage your paired child devices.</li>
+        <li><strong>Child Device Auth &amp; Strict Ownership:</strong> Each paired child device authenticates via Firebase Anonymous Authentication and binds its unique auth ID (<code>info/childAuthUid</code>) using a single-use, 15-minute pairing code. Database access rules restrict each family tree strictly to the owning parent UID (<code>$uid == auth.uid</code>) and the bound active child device.</li>
+        <li><strong>What is synced under your parent account:</strong> Parent profile metadata, child device online/battery/permission status, live GPS coordinates, daily app usage stats, installed app list, notifications (when enabled; parent app fetches the most recent 50), blocked-app rules, lock state, parent-issued safety commands/acknowledgments, and single-slot live media relay frames/audio chunks while a session is active.</li>
+        <li><strong>In-transit protection:</strong> All traffic uses HTTPS/TLS only. Cleartext (unencrypted HTTP) network traffic is disabled via Android Network Security Config (<code>android:usesCleartextTraffic="false"</code>), and the default database URL is locked to the official OmLabs Firebase instance.</li>
+        <li><strong>On-device protection:</strong> Both apps disable automatic Android cloud backups (<code>android:allowBackup="false"</code>), encrypt stored pairing/session settings using <code>EncryptedSharedPreferences</code>, hash the 4-digit Parent PIN using salted PBKDF2-HMAC-SHA256 with brute-force lockout protection, and strip verbose debug logs from release builds.</li>
+        <li><strong>Local recordings:</strong> When a parent records live audio, camera video, or screen mirroring, the recording is created and saved <strong>locally on the parent's Android device only</strong> (<code>Music/FamilyLock</code> or <code>Movies/FamilyLock</code>) with automatic low-storage protection so files close safely. Recordings are never uploaded to OmLabs servers.</li>
       </ul>
       <p>
-        Google Firebase processes data in accordance with Google's privacy and security practices. You can learn more at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a>.
+        Google Firebase processes cloud data in accordance with Google's privacy and security practices. You can learn more at <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a>.
       </p>
     </section>
 
@@ -612,7 +633,7 @@
       <h2><span class="section-num">5</span> Data Sharing &amp; Third Parties</h2>
       <p>We share data <strong>only</strong> as necessary to operate FamilyLock's parental safety features:</p>
       <ul>
-        <li><strong>Paired Parent Device:</strong> Data synced from FamilyLock Child is made available exclusively to the FamilyLock Parent app paired with the matching family code.</li>
+        <li><strong>Paired Parent Account:</strong> Data synced from FamilyLock Child is made available exclusively to the authenticated FamilyLock Parent account that owns the paired child record.</li>
         <li><strong>Infrastructure Provider:</strong> Google Firebase (Authentication and Realtime Database) hosts and relays encrypted sync data on our behalf.</li>
         <li><strong>Legal Requirements:</strong> We may disclose limited information only if strictly required by applicable law, valid court order, or legal process.</li>
       </ul>
@@ -622,51 +643,74 @@
     </section>
 
     <section class="card" id="consent">
-      <h2><span class="section-num">6</span> Parental Consent, Children's Privacy &amp; Controls</h2>
+      <h2><span class="section-num">6</span> Parental Consent, India DPDP Act &amp; Controls</h2>
       <p>
-        FamilyLock is intended to be set up and managed by a parent or legal guardian. In compliance with applicable children's privacy laws (including COPPA and GDPR principles for parental consent), we do not knowingly collect personal information from children independently of a parent's setup and consent.
+        FamilyLock is intended to be set up and managed solely by a parent or lawful guardian. In compliance with applicable children's privacy laws—including the <strong>Digital Personal Data Protection (DPDP) Act, 2023 (India)</strong> (verifiable parental consent before processing personal data of a child under 18), as well as COPPA and GDPR parental-consent principles—we do not knowingly collect personal information from children independently of a parent's verified account setup, explicit in-app disclosure acceptance, and manual permission grants.
       </p>
-      <p>Parents and guardians can manage or stop data collection at any time by:</p>
+      <p>Parents and lawful guardians can review, withdraw consent, or stop data collection at any time by:</p>
       <ul>
-        <li>Revoking individual permissions (Location, Usage Access, Accessibility, Notification Access, Camera, Microphone, or Device Admin) in Android Settings on the child's device.</li>
-        <li>Unpairing or resetting the family code inside the app settings.</li>
-        <li>Disabling Device Admin protection (using the parent-controlled PIN if enabled) and uninstalling <strong>FamilyLock Child</strong> and/or <strong>FamilyLock Parent</strong>.</li>
+        <li>Revoking individual permissions (Location, Usage Access, Accessibility, Notification Access, Camera, Microphone, Media Projection, or Device Admin) in Android Settings on the child's device.</li>
+        <li>Stopping any live camera, screen mirroring, or audio session immediately inside the Parent app (or via Android's system controls on the child device).</li>
+        <li>Unpairing devices or using <strong>Delete Account &amp; All Data</strong> inside FamilyLock Parent Settings.</li>
+        <li>Disabling Device Admin protection (using the Parent PIN if enabled) and uninstalling <strong>FamilyLock Child</strong> and/or <strong>FamilyLock Parent</strong>.</li>
       </ul>
     </section>
 
     <section class="card" id="deletion">
-      <h2><span class="section-num">7</span> Data Retention &amp; How to Request Deletion</h2>
+      <h2><span class="section-num">7</span> Data Retention &amp; How to Delete Your Data</h2>
+      <h3>Data Retention Schedule</h3>
+      <ul>
+        <li><strong>Active account &amp; paired device data:</strong> Profile data, device status, location, usage stats, rules, and command history are retained only while your parent account and child pairing remain active.</li>
+        <li><strong>Live media relay (camera, screen mirroring, one-way audio):</strong> Each live feature writes to a single overwritten database slot (<code>media/remote_camera</code>, <code>media/screen_mirror</code>, <code>media/live_audio</code>) rather than accumulating history. Old frames/chunks are immediately replaced while streaming.</li>
+        <li><strong>Pairing codes:</strong> Single-use codes expire after <strong>15 minutes</strong> and previously unused codes are deleted when a new code is generated.</li>
+        <li><strong>Local recordings:</strong> Audio/video files saved on the parent's device remain solely under the parent's control until deleted from the device's gallery/file manager.</li>
+      </ul>
+      <h3>Option A: Instant In-App Account &amp; Data Deletion</h3>
       <p>
-        Synced family data remains in Firebase Realtime Database only for as long as your family pairing record is active so the Parent app can display current device safety information.
+        In <strong>FamilyLock Parent v1.2.1</strong>, open <strong>Settings (Me) &rarr; Delete Account &amp; All Data</strong>, re-enter your account password to verify ownership, and confirm. This permanently deletes your Firebase Authentication parent account and all synced cloud records under <code>/users/{uid}</code>.
       </p>
-      <h3>How to Request Permanent Deletion</h3>
-      <p>You can request permanent deletion of all data associated with your family pairing code at any time:</p>
+      <h3>Option B: Email Deletion Request</h3>
       <ol>
         <li>Send an email to <a href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Data%20Deletion%20Request">kamalsharmayt2007@gmail.com</a> with the subject line <strong>"FamilyLock Data Deletion Request"</strong>.</li>
-        <li>Include your <strong>Family Pairing Code</strong> (and specify whether you are using the default OmLabs Firebase database or a custom Firebase URL) so we can locate and delete the exact record.</li>
-        <li>We will verify your request and permanently delete all synced records under that family code (location, usage stats, alerts, device status, and command history) within <strong>7 business days</strong> (and no later than 30 days). We will reply by email to confirm completion.</li>
+        <li>Include your registered <strong>Parent Account Email</strong> (or legacy Family Pairing Code) so we can locate and verify the exact record.</li>
+        <li>We will verify ownership and permanently delete all synced cloud records (profile, location, usage stats, alerts, device status, media slots, and command history) within <strong>7 business days</strong> (and no later than 30 days), then confirm completion by email.</li>
       </ol>
       <p>
-        Uninstalling FamilyLock Parent and FamilyLock Child immediately deletes all locally stored pairing settings and preferences on your devices.
+        Uninstalling FamilyLock Parent and FamilyLock Child immediately deletes all locally stored encrypted preferences and pairing settings on those devices.
       </p>
     </section>
 
     <section class="card" id="contact">
       <h2><span class="section-num">8</span> Changes &amp; Contact Information</h2>
       <p>
-        We may update this Privacy Policy as FamilyLock evolves or as required by legal or app-store guidelines. When we make changes, we will update the <strong>Effective Date</strong> at the top of this page.
+        We may update this Privacy Policy and Terms of Use as FamilyLock evolves or as required by legal or platform guidelines. When we make changes, we will update the <strong>Effective Date</strong> at the top of this page.
       </p>
       <div class="contact-box">
-        <strong>OmLabs — Privacy &amp; Support</strong><br />
+        <strong>OmLabs — Privacy &amp; Grievance Contact</strong><br />
         Developer / Publisher: OmLabs<br />
-        Apps: FamilyLock Parent (v1.0) &amp; FamilyLock Child (v2.0)<br />
+        Apps: FamilyLock Parent (v1.2.1) &amp; FamilyLock Child (v1.2.1)<br />
         Email: <a href="mailto:kamalsharmayt2007@gmail.com">kamalsharmayt2007@gmail.com</a>
       </div>
+    </section>
+
+    <section class="card" id="terms">
+      <h2><span class="section-num">9</span> Terms of Use</h2>
+      <p>
+        By installing, registering for, or using <strong>FamilyLock Parent</strong> or <strong>FamilyLock Child</strong> (v1.2.1), you agree to the following Terms of Use:
+      </p>
+      <ul>
+        <li><strong>Authorized Parental Use Only:</strong> You represent and warrant that you are the parent, legal guardian, or owner of any device on which FamilyLock Child is installed, and that you have legal authority and required consent to supervise the child's device. Using FamilyLock to monitor an adult, spouse, employee, or any third party without lawful consent is strictly prohibited.</li>
+        <li><strong>Account &amp; PIN Security:</strong> You are responsible for safeguarding your parent Email/Password login credentials and 4-digit Parent PIN, and for keeping your apps updated to receive security fixes.</li>
+        <li><strong>Live Monitoring &amp; Local Recordings:</strong> You agree to use Camera, Microphone/One-Way Audio, Screen Mirroring, and local recording features strictly for lawful child-safety purposes and in compliance with all applicable local recording and privacy laws. You are solely responsible for securing or deleting any recordings saved locally on your parent device.</li>
+        <li><strong>Service Availability &amp; Android Limits:</strong> FamilyLock relies on third-party infrastructure (Google Firebase) and Android OS permissions/battery policies. We do not guarantee uninterrupted, error-free operation on every device model or network condition.</li>
+        <li><strong>Disclaimer &amp; Limitation of Liability:</strong> To the maximum extent permitted by applicable law, FamilyLock is provided "as is" and "as available" without warranties of any kind. OmLabs shall not be liable for any indirect, incidental, or consequential damages arising from misuse, unauthorized access caused by weak credentials, device settings, or service outages.</li>
+        <li><strong>Governing Law:</strong> These Terms are governed by the laws of India, without regard to conflict-of-law principles. For questions or complaints regarding these Terms or data practices, contact <a href="mailto:kamalsharmayt2007@gmail.com">kamalsharmayt2007@gmail.com</a>.</li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 OmLabs. All rights reserved. &bull; FamilyLock Privacy Policy
+    &copy; 2026 OmLabs. All rights reserved. &bull; FamilyLock v1.2.1 Privacy Policy &amp; Terms of Use
   </footer>
 </body>
 </html>
