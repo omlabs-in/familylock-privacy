@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy &amp; Terms of Use — FamilyLock by OmLabs</title>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://omlabs-in.github.io; base-uri 'none'; form-action 'none';" />
+  <link rel="icon" type="image/png" sizes="32x32" href="store-assets/om-labs-favicon-32.png" />
+  <link rel="apple-touch-icon" href="store-assets/om-labs-logo.png" />
   <meta name="referrer" content="no-referrer" />
   <meta name="description" content="Privacy Policy and Terms of Use for FamilyLock Parent v1.2.1 and FamilyLock Child v1.2.1, published by OmLabs. Covers Email/Password Auth, remote camera/audio, screen mirroring, local recordings, data retention, and India DPDP Act parental consent." />
   <style>
@@ -80,6 +82,17 @@
       margin: 0 auto;
       position: relative;
       z-index: 1;
+    }
+
+    .hero-logo {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 14px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.28), 0 0 24px rgba(34, 211, 238, 0.28);
     }
 
     .badge {
@@ -356,6 +369,28 @@
       text-decoration: underline;
     }
 
+    .contact-box a.support-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      background: linear-gradient(135deg, var(--purple) 0%, var(--blue) 100%);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .contact-box a.support-btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.94;
+      text-decoration: none;
+    }
+
     .table-wrap {
       overflow-x: auto;
       margin-top: 10px;
@@ -389,6 +424,23 @@
       padding: 8px 16px 36px;
     }
 
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+    }
+
     @media (max-width: 600px) {
       .hero {
         padding: 36px 16px 56px;
@@ -407,6 +459,7 @@
 <body>
   <header class="hero">
     <div class="hero-inner">
+      <img class="hero-logo" src="store-assets/om-labs-logo.png" alt="Om Labs logo" width="82" height="82" />
       <div class="badge">OmLabs &bull; Official Privacy Policy &amp; Terms</div>
       <h1>FamilyLock Privacy Policy &amp; Terms</h1>
       <p>
@@ -671,7 +724,7 @@
       </p>
       <h3>Option B: Email Deletion Request</h3>
       <ol>
-        <li>Send an email to <a href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Data%20Deletion%20Request">kamalsharmayt2007@gmail.com</a> with the subject line <strong>"FamilyLock Data Deletion Request"</strong>.</li>
+        <li>Send an email to <a href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Data%20Deletion%20Request">Om Labs Support</a> with the subject line <strong>"FamilyLock Data Deletion Request"</strong>.</li>
         <li>Include your registered <strong>Parent Account Email</strong> (or legacy Family Pairing Code) so we can locate and verify the exact record.</li>
         <li>We will verify ownership and permanently delete all synced cloud records (profile, location, usage stats, alerts, device status, media slots, and command history) within <strong>7 business days</strong> (and no later than 30 days), then confirm completion by email.</li>
       </ol>
@@ -689,7 +742,8 @@
         <strong>OmLabs — Privacy &amp; Grievance Contact</strong><br />
         Developer / Publisher: OmLabs<br />
         Apps: FamilyLock Parent (v1.2.1) &amp; FamilyLock Child (v1.2.1)<br />
-        Email: <a href="mailto:kamalsharmayt2007@gmail.com">kamalsharmayt2007@gmail.com</a>
+        Contact: Om Labs Support<br />
+        <a class="support-btn" href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Privacy%20%26%20Data%20Inquiry">Contact Privacy Support</a>
       </div>
     </section>
 
@@ -704,13 +758,16 @@
         <li><strong>Live Monitoring &amp; Local Recordings:</strong> You agree to use Camera, Microphone/One-Way Audio, Screen Mirroring, and local recording features strictly for lawful child-safety purposes and in compliance with all applicable local recording and privacy laws. You are solely responsible for securing or deleting any recordings saved locally on your parent device.</li>
         <li><strong>Service Availability &amp; Android Limits:</strong> FamilyLock relies on third-party infrastructure (Google Firebase) and Android OS permissions/battery policies. We do not guarantee uninterrupted, error-free operation on every device model or network condition.</li>
         <li><strong>Disclaimer &amp; Limitation of Liability:</strong> To the maximum extent permitted by applicable law, FamilyLock is provided "as is" and "as available" without warranties of any kind. OmLabs shall not be liable for any indirect, incidental, or consequential damages arising from misuse, unauthorized access caused by weak credentials, device settings, or service outages.</li>
-        <li><strong>Governing Law:</strong> These Terms are governed by the laws of India, without regard to conflict-of-law principles. For questions or complaints regarding these Terms or data practices, contact <a href="mailto:kamalsharmayt2007@gmail.com">kamalsharmayt2007@gmail.com</a>.</li>
+        <li><strong>Governing Law:</strong> These Terms are governed by the laws of India, without regard to conflict-of-law principles. For questions or complaints regarding these Terms or data practices, contact <a href="mailto:kamalsharmayt2007@gmail.com?subject=FamilyLock%20Privacy%20%26%20Terms%20Inquiry">Om Labs Support</a>.</li>
       </ul>
     </section>
   </main>
 
   <footer>
-    &copy; 2026 OmLabs. All rights reserved. &bull; FamilyLock v1.2.1 Privacy Policy &amp; Terms of Use
+    <span class="footer-brand">
+      <img class="footer-logo" src="store-assets/om-labs-logo.png" alt="" width="24" height="24" aria-hidden="true" />
+      <span>&copy; 2026 OmLabs. All rights reserved. &bull; FamilyLock v1.2.1 Privacy Policy &amp; Terms of Use</span>
+    </span>
   </footer>
 </body>
 </html>
